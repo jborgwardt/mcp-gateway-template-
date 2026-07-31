@@ -13,3 +13,7 @@ dist
 /test/embeddings/.direnv/
 /test/embeddings/.envrc
 /test/embeddings/.lsp/
+
+# fleet runtime
+fleet/cyberlab/data/
+fleet/cyberlab/.env

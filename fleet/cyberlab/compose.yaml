@@ -1,0 +1,95 @@
+# cyberlab — same stack on Mac, panzer, VPS
+# Authorized range: systems you own / this Docker network only.
+# Source of truth for fleet deploy (not panzer-only).
+
+name: cyberlab
+
+networks:
+  cyberlab:
+    driver: bridge
+    internal: false
+    ipam:
+      config:
+        # Avoid 172.30.0.0/16 (npm-net on panzer) and common compose defaults
+        - subnet: 10.66.66.0/24
+
+services:
+  kali:
+    build:
+      context: .
+      dockerfile: Dockerfile.kali
+    image: local/cyberlab-kali:latest
+    container_name: cyberlab-kali
+    hostname: kali
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.10
+    ports:
+      # SSH into attack box (host port overridable via .env)
+      - "${CYBERLAB_SSH_PORT:-2222}:22"
+    volumes:
+      - ${CYBERLAB_DATA:-./data}/kali-home:/root/lab
+      - ${CYBERLAB_DATA:-./data}/logs:/var/log/cyberlab
+    environment:
+      - TZ=${TZ:-America/Chicago}
+    dns:
+      - 1.1.1.1
+      - 1.0.0.1
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
+    stdin_open: true
+    tty: true
+
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    container_name: cyberlab-juice-shop
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.20
+    environment:
+      - NODE_ENV=dangerous
+
+  # Several classic lab images are amd64-only; Docker Desktop on Apple Silicon emulates them.
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    platform: linux/amd64
+    container_name: cyberlab-dvwa
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.21
+
+  webgoat:
+    image: webgoat/goatandwolf:latest
+    container_name: cyberlab-webgoat
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.22
+
+  # Classic Metasploitable2 (deliberately ancient / exploitable)
+  metasploitable2:
+    image: tleemcjr/metasploitable2:latest
+    platform: linux/amd64
+    container_name: cyberlab-metasploitable2
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.23
+    privileged: true
+    command: /bin/services.sh
+
+  vulhub-thinkphp:
+    image: vulhub/thinkphp:5.0.20
+    platform: linux/amd64
+    container_name: cyberlab-thinkphp
+    restart: unless-stopped
+    networks:
+      cyberlab:
+        ipv4_address: 10.66.66.24

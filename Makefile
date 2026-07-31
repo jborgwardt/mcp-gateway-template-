@@ -46,7 +46,7 @@ docs:
 
 push-module-image:
 	cp -r dist ./module-image
-	docker buildx build --push --platform=linux/amd64,linux/arm64,darwin/amd64,darwin/arm64,windows/amd64,windows/arm64 --build-arg TAG=$(TAG) --tag=docker/docker-mcp-cli-desktop-module:$(TAG) ./module-image
+	docker buildx build --push --platform=linux/amd64,linux/arm64,darwin/amd64,darwin/arm64,windows/amd64,windows/arm64 --build-arg TAG=$(TAG) --tag=ghcr.io/jborgwardt/docker-mcp-cli-desktop-module:$(TAG) ./module-image
 	rm -rf ./module-image/dist
 
 mcp-package:
@@ -80,4 +80,11 @@ push-l7proxy-image:
 push-dns-forwarder-image:
 	docker buildx bake dns-forwarder --push
 
-.PHONY: format lint clean docker-mcp-cross push-module-image mcp-package test docker-mcp push-mcp-gateway push-l4proxy-image push-l7proxy-image push-dns-forwarder-image docs
+profile-select:
+	./scripts/mcp-profile-select $(or $(PROFILE),vohefett)
+
+# Fleet cyberlab (same stack on mac|panzer|vps). HOST=mac|panzer|vps MODE=--targets-only|--build-kali|--all
+cyberlab:
+	./fleet/deploy-cyberlab.sh $(or $(HOST),mac) $(or $(MODE),--targets-only)
+
+.PHONY: format lint clean docker-mcp-cross push-module-image mcp-package test docker-mcp push-mcp-gateway push-l4proxy-image push-l7proxy-image push-dns-forwarder-image profile-select cyberlab docs

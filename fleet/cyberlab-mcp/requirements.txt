@@ -1,0 +1,2 @@
+# 1.12.x has FastMCP; 2.x restructured the package
+mcp==1.12.4

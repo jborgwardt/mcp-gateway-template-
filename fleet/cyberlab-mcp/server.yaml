@@ -1,0 +1,26 @@
+# Docker MCP Gateway server entry — add with:
+#   docker mcp profile server add vohefett --server file://$PWD/fleet/cyberlab-mcp/server.yaml
+# or after image build / push:
+#   docker mcp profile server add vohefett --server docker://local/cyberlab-mcp:latest
+#
+# Note: file:// refs resolve under ~/.docker/mcp/catalogs — prefer docker:// image ref.
+
+name: cyberlab-mcp
+title: Cyberlab (authorized range)
+type: server
+description: >
+  Lab-only offensive tools for the fleet cyberlab network (10.66.66.0/24).
+  nmap, HTTP probes, Kali docker exec allowlist. Not for scanning the public internet.
+image: local/cyberlab-mcp:latest
+longLived: false
+# Docker socket lets lab_kali_exec reach cyberlab-kali on the host.
+# Only enable on machines that run the cyberlab stack.
+volumes:
+  - /var/run/docker.sock:/var/run/docker.sock
+metadata:
+  category: security
+  tags:
+    - cyberlab
+    - pentest
+    - authorized
+    - nmap
