@@ -1,3 +1,10 @@
 {
-  "mcpServers": {}
+  "mcpServers": {
+    "bifrost": {
+      "url": "https://mcp.heil.haus/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-bf-b981c257-75fa-49bd-a47c-995c3747ffb6"
+      }
+    }
+  }
 }
