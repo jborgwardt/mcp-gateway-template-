@@ -11,8 +11,8 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/docker"
-	mcpclient "github.com/docker/mcp-gateway/pkg/mcp"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	mcpclient "github.com/jborgwardt/mcp-gateway-template-/pkg/mcp"
 )
 
 func createDockerClient(t *testing.T) docker.Client {

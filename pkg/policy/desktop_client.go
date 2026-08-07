@@ -3,7 +3,7 @@ package policy
 import (
 	"context"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 // DesktopClient calls the Docker Desktop backend policy endpoint.

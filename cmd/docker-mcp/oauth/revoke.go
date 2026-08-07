@@ -6,11 +6,11 @@ import (
 
 	seclient "github.com/docker/secrets-engine/client"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 // Function pointers for testability (same pattern as pkg/workingset/oauth.go).

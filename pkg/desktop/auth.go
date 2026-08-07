@@ -6,7 +6,7 @@ import (
 	"net/url"
 	"reflect"
 
-	"github.com/docker/mcp-gateway/pkg/contextkeys"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/contextkeys"
 )
 
 type OAuthApp struct {

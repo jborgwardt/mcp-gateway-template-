@@ -11,9 +11,9 @@ import (
 	"github.com/google/jsonschema-go/jsonschema"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/gateway/embeddings"
-	"github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/embeddings"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 // generateEmbedding generates an embedding vector from text using OpenAI's API

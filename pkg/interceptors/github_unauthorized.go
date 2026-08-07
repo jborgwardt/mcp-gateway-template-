@@ -9,8 +9,8 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/contextkeys"
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/contextkeys"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 // getGitHubOAuthURL is a variable function so it can be mocked in tests

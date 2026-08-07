@@ -17,8 +17,8 @@ import (
 	"github.com/golang-migrate/migrate/v4/source/iofs"
 	"github.com/jmoiron/sqlx"
 
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/user"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/user"
 
 	// This enables to sqlite driver
 	_ "modernc.org/sqlite"

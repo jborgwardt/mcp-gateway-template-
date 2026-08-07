@@ -5,7 +5,7 @@ import (
 
 	"github.com/docker/cli/cli/command"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 type Features interface {

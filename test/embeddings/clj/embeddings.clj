@@ -82,12 +82,14 @@
    "stripe"
    "elevenlabs"])
 
+(def tool-json-dir "examples/tool_registrations/tool-json")
+
 (def fetch (memoize (fn [url] (try (:body (curl/get url)) (catch Throwable _ "")))))
 
 (defn filter-names [coll] (->> coll (map :name)))
 
 (defn read-catalog []
-  (->> (slurp "/Users/slim/.docker/mcp/catalogs/docker-mcp.yaml")
+  (->> (slurp (str (System/getProperty "user.home") "/.docker/mcp/catalogs/docker-mcp.yaml"))
        (yaml/parse-string)
        :registry
        (map (fn [[k v]] (assoc (select-keys v [:title :description :type :readme :toolsUrl]) :name (name k))))
@@ -109,9 +111,9 @@
           (for [s servers]
             (count
              (vals
-              (json/parse-string (slurp (format "/Users/slim/docker/mcp-gateway/examples/tool_registrations/tool-json/%s.json" s)))))))
+              (json/parse-string (slurp (format "%s/%s.json" tool-json-dir s)))))))
   (float (/ (reduce + (for [s servers]
-                        (count (slurp (format "/Users/slim/docker/mcp-gateway/examples/tool_registrations/tool-json/%s.json" s))))) 4))
+                        (count (slurp (format "%s/%s.json" tool-json-dir s))))) 4))
 
   ;; cleanup
   (async/<!! (cleanup-vectors qwen3-config))
@@ -150,7 +152,7 @@
          (vals
           (json/parse-string
            (slurp
-            (format "/Users/slim/docker/mcp-gateway/examples/tool_registrations/tool-json/%s.json" s)) keyword)))))))
+            (format "%s/%s.json" tool-json-dir s)) keyword)))))))
 
   ;; embed servers
   (def catalog (read-catalog))
@@ -189,16 +191,15 @@
      s
      " -> "
      (->
-      (vals (json/parse-string (slurp (format "/Users/slim/docker/mcp-gateway/examples/tool_registrations/tool-json/%s.json" s)) keyword))
+      (vals (json/parse-string (slurp (format "%s/%s.json" tool-json-dir s)) keyword))
       (json/generate-string)
       (count))))
 
   ;; all tools should have less than 2048 tokens in the data being embedded - should be empty 
   (->>
    (for [s servers]
-     (for [tool (vals (json/parse-string (slurp (format "/Users/slim/docker/mcp-gateway/examples/tool_registrations/tool-json/%s.json" s)) keyword))]
+     (for [tool (vals (json/parse-string (slurp (format "%s/%s.json" tool-json-dir s)) keyword))]
        [s (-> tool :tool :name) (tolkien/count-tokens "text-embedding-3-small" (json-with-token-check tool))]))
    (apply concat)
    (filter (fn [[_ _ n]] (< 2048 n)))))
-
 

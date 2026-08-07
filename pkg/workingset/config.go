@@ -10,8 +10,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
 )
 
 func UpdateConfig(ctx context.Context, dao db.DAO, ociService oci.Service, id string, setConfigArgs, getConfigArgs, delConfigArgs []string, getAll bool, outputFormat OutputFormat) error {

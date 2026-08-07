@@ -14,8 +14,8 @@ import (
 	"github.com/google/shlex"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/logs"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/logs"
 )
 
 func Callbacks(logCalls, blockSecrets bool, oauthInterceptorEnabled bool, interceptors []Interceptor) []mcp.Middleware {

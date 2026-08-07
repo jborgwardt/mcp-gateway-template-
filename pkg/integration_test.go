@@ -18,8 +18,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
-	mcpclient "github.com/docker/mcp-gateway/pkg/mcp"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
+	mcpclient "github.com/jborgwardt/mcp-gateway-template-/pkg/mcp"
 )
 
 func thisIsAnIntegrationTest(t *testing.T) {

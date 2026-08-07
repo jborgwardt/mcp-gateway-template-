@@ -14,8 +14,8 @@ import (
 	"github.com/docker/docker/api/types/volume"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	gatewaylog "github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	gatewaylog "github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 func TestPullAndVerifyVerifiesMCPImagesBeforePull(t *testing.T) {

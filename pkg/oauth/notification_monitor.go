@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 // EventType represents the type of OAuth event from Docker Desktop

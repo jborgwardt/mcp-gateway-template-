@@ -4,7 +4,7 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/docker/mcp-gateway/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
 )
 
 type Config struct {

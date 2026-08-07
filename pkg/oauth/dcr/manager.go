@@ -8,9 +8,9 @@ import (
 
 	"github.com/docker/docker-credential-helpers/credentials"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauthdiscovery"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauthdiscovery"
 )
 
 // Manager orchestrates Dynamic Client Registration flows

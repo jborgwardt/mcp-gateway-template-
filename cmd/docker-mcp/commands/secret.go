@@ -10,8 +10,8 @@ import (
 	"github.com/docker/secrets-engine/client/realms"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/formatting"
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/formatting"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
 )
 
 const setSecretExample = `

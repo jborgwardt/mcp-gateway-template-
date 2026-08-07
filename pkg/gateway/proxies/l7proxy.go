@@ -10,9 +10,9 @@ import (
 	"github.com/docker/docker/api/types/container"
 	"github.com/docker/docker/api/types/network"
 
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/sliceutil"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/sliceutil"
 )
 
 const l7Image = "docker/mcp-l7proxy:v1@sha256:ef8fd775fdf8ad060af897018c0db3c52229c493cfde437e86c754f3fcd59233"

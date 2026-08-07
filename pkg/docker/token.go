@@ -5,7 +5,7 @@ import (
 	"encoding/base64"
 	"encoding/json"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 type info struct {

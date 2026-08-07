@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: docker/mcp-gateway
+    image: ghcr.io/jborgwardt/mcp-gateway-template
     ports:
       - "8811:8811"
     command:

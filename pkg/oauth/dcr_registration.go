@@ -6,10 +6,10 @@ import (
 
 	oauthhelpers "github.com/docker/mcp-gateway-oauth-helpers"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauthdiscovery"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauthdiscovery"
 )
 
 // dcrRegistrationClient is the subset of desktop.Tools used for DCR registration.

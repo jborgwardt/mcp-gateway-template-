@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
 )
 
 func Create(name string) error {

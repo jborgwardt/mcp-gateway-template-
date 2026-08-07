@@ -10,7 +10,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/logs"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/logs"
 )
 
 type stdioMCPClient struct {

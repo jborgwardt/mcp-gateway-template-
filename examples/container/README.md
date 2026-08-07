@@ -13,7 +13,7 @@ docker run -d \
     --name=mcp-gateway \
     --use-api-socket \
     -v $HOME/.docker/mcp:/mcp:ro \
-    docker/mcp-gateway \
+    ghcr.io/jborgwardt/mcp-gateway-template \
     --catalog=/mcp/catalogs/docker-mcp.yaml \
     --config=/mcp/config.yaml \
     --registry=/mcp/registry.yaml \

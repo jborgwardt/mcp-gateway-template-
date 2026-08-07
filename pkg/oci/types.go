@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 )
 
 // ServerDetail represents the complete server definition based on the MCP registry schema

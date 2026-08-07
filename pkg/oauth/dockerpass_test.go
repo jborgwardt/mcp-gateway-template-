@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/oauth2"
 
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
 )
 
 // TestEncodeDecodeToken verifies the round-trip encoding of oauth2.Token

@@ -10,10 +10,10 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
 )
 
 // readServersFromURL fetches and parses server definitions from a URL

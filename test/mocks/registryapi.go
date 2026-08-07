@@ -5,7 +5,7 @@ import (
 
 	v0 "github.com/modelcontextprotocol/registry/pkg/api/v0"
 
-	"github.com/docker/mcp-gateway/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
 )
 
 type mockRegistryAPIClient struct {

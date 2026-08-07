@@ -5,7 +5,7 @@ long: |-
     Model Context Protocol (MCP) servers and clients.
 
     For more information see [Docker MCP](/ai/mcp-gateway/) and
-    the public [GitHub repository](https://github.com/docker/mcp-gateway).
+    the public [GitHub repository](https://github.com/jborgwardt/mcp-gateway-template-).
 pname: docker
 plink: docker.yaml
 cname:
@@ -48,4 +48,3 @@ experimental: false
 experimentalcli: false
 kubernetes: false
 swarm: false
-

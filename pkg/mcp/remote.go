@@ -11,12 +11,12 @@ import (
 	seclient "github.com/docker/secrets-engine/client"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauth"
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 type remoteMCPClient struct {

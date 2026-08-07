@@ -52,26 +52,26 @@ target _base {
 target jcat {
   inherits = ["_base"]
   context = "tools/jcat"
-  output = ["type=image,name=docker/jcat"]
+  output = ["type=image,name=ghcr.io/jborgwardt/mcp-jcat"]
 }
 
 
 target l4proxy {
   inherits = ["_base"]
   context = "tools/l4proxy"
-  output = ["type=image,name=docker/mcp-l4proxy:v1"]
+  output = ["type=image,name=ghcr.io/jborgwardt/mcp-l4proxy:v1"]
 }
 
 target l7proxy {
   inherits = ["_base"]
   context = "tools/l7proxy"
-  output = ["type=image,name=docker/mcp-l7proxy:v1"]
+  output = ["type=image,name=ghcr.io/jborgwardt/mcp-l7proxy:v1"]
 }
 
 target dns-forwarder {
   inherits = ["_base"]
   context = "tools/dns-forwarder"
-  output = ["type=image,name=docker/mcp-dns-forwarder:v1"]
+  output = ["type=image,name=ghcr.io/jborgwardt/mcp-dns-forwarder:v1"]
 }
 
 target mcp-gateway {
@@ -79,9 +79,8 @@ target mcp-gateway {
   context = "."
   target = "mcp-gateway"
   output = [
-    "type=image,name=docker/mcp-gateway",
-    #"type=image,name=docker/mcp-gateway:v1", last commit pushed with v1 tag: 261fd774d271974ae196b1cbc3acc04aceb3257b 
-    "type=image,name=docker/mcp-gateway:v2",
+    "type=image,name=ghcr.io/jborgwardt/mcp-gateway-template",
+    "type=image,name=ghcr.io/jborgwardt/mcp-gateway-template:v2",
   ]
 }
 
@@ -90,7 +89,7 @@ target mcp-gateway-dind {
   context = "."
   target = "mcp-gateway-dind"
   output = [
-    "type=image,name=docker/mcp-gateway:dind",
+    "type=image,name=ghcr.io/jborgwardt/mcp-gateway-template:dind",
   ]
 }
 

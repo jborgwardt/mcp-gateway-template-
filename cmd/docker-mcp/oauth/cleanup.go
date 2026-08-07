@@ -5,9 +5,9 @@ import (
 
 	seclient "github.com/docker/secrets-engine/client"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 // Function pointers for testability.

@@ -7,8 +7,8 @@ import (
 
 	"github.com/google/jsonschema-go/jsonschema"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 // serverValidation holds validation results for a single server.

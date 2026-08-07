@@ -17,7 +17,7 @@ import (
 	"github.com/opencontainers/image-spec/specs-go"
 	oci "github.com/opencontainers/image-spec/specs-go/v1"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 const MCPServerArtifactType = "application/vnd.docker.mcp.server"

@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 // DefaultOAuthPort is the default port for the OAuth callback server

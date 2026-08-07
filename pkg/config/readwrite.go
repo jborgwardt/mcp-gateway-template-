@@ -8,8 +8,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/user"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/user"
 )
 
 func ReadTools(ctx context.Context, docker docker.Client) ([]byte, error) {

@@ -1,0 +1,38 @@
+{
+  "name": "mcp-gateway-web-ui",
+  "version": "0.1.0",
+  "description": "Web UI for managing Docker MCP Gateway profiles and servers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "node server.js --port 3000",
+    "start:mac": "node server.js --port 3000 --gateway-url ws://localhost:8080",
+    "start:vps": "node server.js --port 3000 --host 0.0.0.0 --gateway-url ws://localhost:8080",
+    "dev": "npx nodemon server.js",
+    "serve": "npx serve . -p 3000",
+    "build": "echo 'No build required - static files'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "mcp-gateway-web": "./server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "docker",
+    "gateway",
+    "web-ui"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "minimist": "^1.2.8",
+    "ws": "^8.15.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "serve": "^14.2.1"
+  }
+}

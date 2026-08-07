@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 // TestNewDefaultClientNoDesktop verifies Desktop detection can be disabled.

@@ -11,11 +11,11 @@ import (
 
 	"golang.org/x/oauth2"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 // Function pointers for testability (same pattern as pkg/workingset/oauth.go).

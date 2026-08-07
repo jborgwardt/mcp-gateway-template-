@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 // ServerURL represents a parsed MCP registry URL

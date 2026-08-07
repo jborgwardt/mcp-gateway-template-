@@ -6,9 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	catalognext "github.com/docker/mcp-gateway/pkg/catalog_next"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
+	catalognext "github.com/jborgwardt/mcp-gateway-template-/pkg/catalog_next"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
 )
 
 // EnsureCatalogExists checks whether the Docker MCP catalog is available

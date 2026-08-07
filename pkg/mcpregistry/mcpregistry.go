@@ -3,7 +3,7 @@ package mcpregistry
 import (
 	"encoding/json"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 )
 
 // Registry represents a JSON registry response with server definitions

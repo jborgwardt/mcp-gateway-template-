@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 // Fetches a URL and returns the body as a byte slice.

@@ -12,9 +12,9 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/metric"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	"github.com/docker/mcp-gateway/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
 )
 
 func getClientConfig(ss *mcp.ServerSession, server *mcp.Server) *clientConfig {

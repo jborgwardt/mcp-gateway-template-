@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 )
 
 // mockDesktopModeForMixedTests sets up Desktop mode mocks including the

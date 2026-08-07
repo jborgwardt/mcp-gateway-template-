@@ -9,9 +9,9 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/client"
-	"github.com/docker/mcp-gateway/pkg/db"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
 )
 
 type WithOptions struct {

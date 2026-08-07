@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
 )
 
 func TestExportYAML(t *testing.T) {

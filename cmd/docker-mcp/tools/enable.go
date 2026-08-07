@@ -9,9 +9,9 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
 )
 
 func Disable(ctx context.Context, docker docker.Client, toolNames []string, serverName string) error {

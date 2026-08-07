@@ -1,36 +1,36 @@
 arxiv-mcp-server:
-  storage_path: /Users/slim/arxiv
+  storage_path: /tmp/mcp-gateway-template/arxiv
 desktop-commander:
   paths:
-    - /Users/slim
+    - /tmp/mcp-gateway-template
 dockerhub:
-  username: jimclark106
+  username: your-dockerhub-username
 filesystem:
   paths:
-    - /Users/slim
+    - /tmp/mcp-gateway-template
 gmail-mcp:
-  email_address: slimslenderslacks@gmail.com
+  email_address: you@example.com
 kubectl-mcp-server:
-  kubeconfig: /Users/slim/.kube/config
+  kubeconfig: /tmp/mcp-gateway-template/.kube/config
 kubernetes:
-  config_path: /Users/slim
+  config_path: /tmp/mcp-gateway-template
 markdownify:
   paths:
-    - /Users/slim
+    - /tmp/mcp-gateway-template
 markitdown:
   paths:
-    - /Users/slim
+    - /tmp/mcp-gateway-template
 openapi-schema:
-  SchemaPath: /Users/slim
+  SchemaPath: /tmp/mcp-gateway-template
 resend:
-  reply_to: slimslenderslacks@gmail.com
-  sender: slimslenderslacks@gmail.com
+  reply_to: you@example.com
+  sender: you@example.com
 rust-mcp-filesystem:
   allow_write: true
   allowed_directories:
-    - /Users/slim
+    - /tmp/mcp-gateway-template
 slack:
-  team_id: E7UHBTE03
-  channel_ids: C08J27QSJJJ
+  team_id: T012345678
+  channel_ids: C012345678
 elevenlabs:
-  data: /Users/slim/elevenlabs
+  data: /tmp/mcp-gateway-template/elevenlabs

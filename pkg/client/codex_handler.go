@@ -9,7 +9,7 @@ import (
 
 	"github.com/pelletier/go-toml/v2"
 
-	"github.com/docker/mcp-gateway/pkg/user"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/user"
 )
 
 var installCheckPaths = []string{

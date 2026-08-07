@@ -9,7 +9,7 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/docker/mcp-gateway/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
 )
 
 // TelemetryMiddleware tracks list operations and other gateway operations

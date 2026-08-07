@@ -17,10 +17,10 @@ const (
 	ServiceName = "docker-mcp-gateway"
 
 	// TracerName is the tracer name for MCP Gateway
-	TracerName = "github.com/docker/mcp-gateway"
+	TracerName = "github.com/jborgwardt/mcp-gateway-template-"
 
 	// MeterName is the meter name for MCP Gateway
-	MeterName = "github.com/docker/mcp-gateway"
+	MeterName = "github.com/jborgwardt/mcp-gateway-template-"
 )
 
 var (

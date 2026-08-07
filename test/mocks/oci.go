@@ -9,7 +9,7 @@ import (
 	"github.com/google/go-containerregistry/pkg/v1/types"
 	"github.com/opencontainers/go-digest"
 
-	"github.com/docker/mcp-gateway/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
 )
 
 type MockOCIServiceOption func(*MockOCIServiceOptions)

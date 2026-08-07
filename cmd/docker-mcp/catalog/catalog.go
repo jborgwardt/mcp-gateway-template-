@@ -5,7 +5,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/yq"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/yq"
 )
 
 const (

@@ -15,8 +15,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
-	"github.com/docker/mcp-gateway/pkg/user"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/user"
 )
 
 const (

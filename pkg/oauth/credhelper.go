@@ -14,9 +14,9 @@ import (
 	"github.com/docker/docker-credential-helpers/credentials"
 	seclient "github.com/docker/secrets-engine/client"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
 )
 
 // CredentialHelper provides secure access to OAuth tokens via credential helpers.

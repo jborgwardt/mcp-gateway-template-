@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/gateway/embeddings"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/embeddings"
 )
 
 // TestCloseStopsContainer verifies that Close() stops the Docker container

@@ -3,11 +3,11 @@ package workingset
 import (
 	"context"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	policycontext "github.com/docker/mcp-gateway/pkg/policy/context"
-	"github.com/docker/mcp-gateway/pkg/policy/policyutil"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	policycontext "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/context"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy/policyutil"
 )
 
 // policyContextForWorkingSet returns policy context for a working set.

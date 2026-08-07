@@ -11,7 +11,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
 )
 
 func Export(ctx context.Context, dao db.DAO, id string, filename string) error {

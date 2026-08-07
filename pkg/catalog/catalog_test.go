@@ -11,7 +11,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 func TestCatalogGetWithConfigured(t *testing.T) {

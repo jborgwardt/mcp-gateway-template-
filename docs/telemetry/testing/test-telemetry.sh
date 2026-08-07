@@ -143,11 +143,11 @@ EOF
     sleep 2
     
     # Check collector logs
-    if docker logs otel-collector-debug 2>&1 | grep -q "InstrumentationScope github.com/docker/mcp-gateway"; then
+    if docker logs otel-collector-debug 2>&1 | grep -q "InstrumentationScope github.com/jborgwardt/mcp-gateway-template-"; then
         echo -e "${GREEN}✅ MCP Gateway telemetry detected!${NC}"
         echo ""
         echo "Sample telemetry data:"
-        docker logs otel-collector-debug 2>&1 | grep -A10 "github.com/docker/mcp-gateway" | head -20
+        docker logs otel-collector-debug 2>&1 | grep -A10 "github.com/jborgwardt/mcp-gateway-template-" | head -20
     else
         echo -e "${YELLOW}⚠️  No MCP Gateway telemetry detected yet${NC}"
         echo "This is normal if no tool calls were made."

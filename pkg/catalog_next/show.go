@@ -12,10 +12,10 @@ import (
 	"github.com/goccy/go-yaml"
 	"github.com/google/go-containerregistry/pkg/name"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 func Show(ctx context.Context, dao db.DAO, ociService oci.Service, refStr string, format workingset.OutputFormat, pullOptionParam string, yqExpr string) error {

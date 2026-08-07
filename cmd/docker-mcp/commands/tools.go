@@ -4,9 +4,9 @@ import (
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/tools"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/tools"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 func toolsCommand(docker docker.Client, dockerCli command.Cli, features features.Features) *cobra.Command {

@@ -3,7 +3,7 @@ package server
 import (
 	"context"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
 )
 
 // getConfiguredSecretNames returns a map of configured secret names for quick lookup.

@@ -17,7 +17,7 @@ backgroundImage: url('https://marp.app/assets/hero-background.svg')
 
 **mcp-find**: Tool Embeddings
 
-https://github.com/docker/mcp-gateway
+https://github.com/jborgwardt/mcp-gateway-template-
 
 ---
 
@@ -120,4 +120,4 @@ Pre-summary to use smaller models
 
 # Marp MCP summary
 
-This slide deck was authored from [8f63ff759892d9b1d591e03e3d2e2dcbe1387012](https://github.com/docker/mcp-gateway/commits/main/).
+This slide deck was authored from [8f63ff759892d9b1d591e03e3d2e2dcbe1387012](https://github.com/jborgwardt/mcp-gateway-template-/commits/main/).

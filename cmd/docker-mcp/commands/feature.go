@@ -8,7 +8,7 @@ import (
 	"github.com/docker/cli/cli/config/configfile"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 // featureCommand creates the `feature` command and its subcommands

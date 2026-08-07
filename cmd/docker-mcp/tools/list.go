@@ -12,12 +12,12 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/metric"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/hints"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/hints"
 )
 
 func List(ctx context.Context, dockerCli command.Cli, version string, gatewayArgs []string, debug bool, show, tool, format string) error {
 	// Initialize telemetry for CLI operations
-	meter := otel.GetMeterProvider().Meter("github.com/docker/mcp-gateway")
+	meter := otel.GetMeterProvider().Meter("github.com/jborgwardt/mcp-gateway-template-")
 	toolsDiscoveredGauge, _ := meter.Int64Gauge("mcp.cli.tools.discovered",
 		metric.WithDescription("Number of tools discovered by CLI"),
 		metric.WithUnit("1"))

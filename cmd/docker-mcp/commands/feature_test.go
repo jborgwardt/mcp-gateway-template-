@@ -6,7 +6,7 @@ import (
 	"github.com/docker/cli/cli/config/configfile"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/docker/mcp-gateway/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 func TestIsFeatureEnabledOAuthInterceptor(t *testing.T) {

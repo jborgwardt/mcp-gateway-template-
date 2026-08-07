@@ -10,7 +10,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/docker/mcp-gateway/pkg/user"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/user"
 )
 
 // MCP_GATEWAY_DOCKER_BIND_ALLOWED_PATHS adds trusted host-path roots to the

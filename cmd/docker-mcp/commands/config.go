@@ -7,9 +7,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/backup"
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/backup"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
 )
 
 func configCommand(docker docker.Client) *cobra.Command {

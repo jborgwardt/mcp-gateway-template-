@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/docker/mcp-gateway/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
 )
 
 // ClientForCLI returns a policy client for CLI usage.

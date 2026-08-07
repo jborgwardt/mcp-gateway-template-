@@ -14,8 +14,8 @@ import (
 
 	oauthhelpers "github.com/docker/mcp-gateway-oauth-helpers"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 func DiscoverOAuthRequirements(ctx context.Context, serverURL string) (*oauthhelpers.Discovery, error) {
@@ -169,7 +169,7 @@ func PerformDCR(ctx context.Context, discovery *oauthhelpers.Discovery, serverNa
 		TokenEndpointAuthMethod: "none",
 		GrantTypes:              []string{"authorization_code", "refresh_token"},
 		ResponseTypes:           []string{"code"},
-		ClientURI:               "https://github.com/docker/mcp-gateway",
+		ClientURI:               "https://github.com/jborgwardt/mcp-gateway-template-",
 		SoftwareID:              "mcp-gateway",
 		SoftwareVersion:         "1.0.0",
 		Contacts:                []string{"support@docker.com"},

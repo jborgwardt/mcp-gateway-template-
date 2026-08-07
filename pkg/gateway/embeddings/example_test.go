@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/gateway/embeddings"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/embeddings"
 )
 
 // Example demonstrates how to use the vector DB client

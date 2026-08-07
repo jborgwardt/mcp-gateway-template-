@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/docker/mcp-gateway/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
 )
 
 func Disconnect(ctx context.Context, cwd string, config client.Config, vendor string, global, quiet bool) error {

@@ -12,9 +12,9 @@ import (
 	cerrdefs "github.com/containerd/errdefs"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/sliceutil"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/sliceutil"
 )
 
 // TargetConfig represents the config that should be set on a target container

@@ -8,9 +8,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
-	"github.com/docker/mcp-gateway/test/mocks"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/test/mocks"
 )
 
 func getMockOciService() oci.Service {

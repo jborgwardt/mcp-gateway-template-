@@ -9,14 +9,14 @@ import (
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/hints"
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/server"
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/features"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	"github.com/docker/mcp-gateway/pkg/terminal"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/hints"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/server"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/terminal"
 )
 
 func serverCommand(docker docker.Client, dockerCli command.Cli, features features.Features) *cobra.Command {

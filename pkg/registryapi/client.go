@@ -10,7 +10,7 @@ import (
 
 	registryapi "github.com/modelcontextprotocol/registry/pkg/api/v0"
 
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 // CommunityRegistryBaseURL is the base URL for the community MCP registry

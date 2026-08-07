@@ -8,11 +8,11 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	"github.com/docker/mcp-gateway/pkg/prompts"
-	// "github.com/docker/mcp-gateway/pkg/prompts"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/prompts"
+	// "github.com/jborgwardt/mcp-gateway-template-/pkg/prompts"
 )
 
 func (g *Gateway) reloadConfiguration(ctx context.Context, configuration Configuration, serverNames []string, clientConfig *clientConfig) error {

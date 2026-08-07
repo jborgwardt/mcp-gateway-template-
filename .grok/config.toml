@@ -1,0 +1,11 @@
+# Project-scoped Grok config — Pi MCP gateway hardwired.
+# Bifrost runs on pi @ 192.168.1.37:8787, public via Caddy as mcp.heil.haus.
+# Source of truth for the stack: fleet/bifrost/
+
+[mcp_servers.bifrost]
+url = "https://mcp.heil.haus/mcp"
+enabled = true
+# LAN fallback (home / split-DNS):
+# url = "http://192.168.1.37:8787/mcp"
+# Tailnet:
+# url = "http://100.64.0.1:8787/mcp"

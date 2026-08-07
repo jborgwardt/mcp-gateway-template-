@@ -11,14 +11,14 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/formatting"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/formatting"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
 )
 
 func AddServers(ctx context.Context, dao db.DAO, registryClient registryapi.Client, ociService oci.Service, id string, servers []string) error {

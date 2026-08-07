@@ -9,9 +9,9 @@ import (
 	seclient "github.com/docker/secrets-engine/client"
 	"golang.org/x/oauth2"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
 )
 
 // DCRProvider represents a dynamically registered OAuth provider

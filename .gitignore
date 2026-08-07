@@ -1,5 +1,6 @@
 bin
 dist
+node_modules/
 .idea/
 /.direnv/
 /.vscode/
@@ -17,3 +18,8 @@ dist
 # fleet runtime
 fleet/cyberlab/data/
 fleet/cyberlab/.env
+fleet/bifrost/data/
+fleet/bifrost/library/data/
+fleet/bifrost/library/bin/
+
+# keep project Cursor MCP hardwire (do not ignore .cursor/)

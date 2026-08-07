@@ -8,9 +8,9 @@ import (
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
-	catalogTypes "github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/yq"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
+	catalogTypes "github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/yq"
 )
 
 func catalogCommand(dockerCli command.Cli) *cobra.Command {

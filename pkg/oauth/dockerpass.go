@@ -11,9 +11,9 @@ import (
 	seclient "github.com/docker/secrets-engine/client"
 	"golang.org/x/oauth2"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/secret"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/secret"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
 )
 
 // Docker pass stores tokens and DCR clients in the OS Keychain at well-known

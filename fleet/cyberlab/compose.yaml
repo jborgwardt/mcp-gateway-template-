@@ -83,7 +83,7 @@ services:
       cyberlab:
         ipv4_address: 10.66.66.23
     privileged: true
-    command: /bin/services.sh
+    command: /bin/sh -c "/bin/services.sh; while true; do sleep 3600; done"
 
   vulhub-thinkphp:
     image: vulhub/thinkphp:5.0.20

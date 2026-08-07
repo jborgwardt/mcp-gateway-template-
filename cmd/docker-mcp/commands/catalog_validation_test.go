@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
 )
 
 func TestDockerCatalogProtection(t *testing.T) {

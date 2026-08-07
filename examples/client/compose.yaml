@@ -7,7 +7,7 @@ services:
       - gateway
 
   gateway:
-    image: docker/mcp-gateway
+    image: ghcr.io/jborgwardt/mcp-gateway-template
     command:
       - --transport=streaming
       - --servers=duckduckgo

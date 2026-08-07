@@ -11,12 +11,12 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/eval"
-	"github.com/docker/mcp-gateway/pkg/gateway/proxies"
-	"github.com/docker/mcp-gateway/pkg/log"
-	mcpclient "github.com/docker/mcp-gateway/pkg/mcp"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/eval"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/proxies"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	mcpclient "github.com/jborgwardt/mcp-gateway-template-/pkg/mcp"
 )
 
 type clientKey struct {

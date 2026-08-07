@@ -15,13 +15,13 @@ import (
 	"github.com/google/go-containerregistry/pkg/name"
 	"golang.org/x/sync/errgroup"
 
-	legacycatalog "github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
-	"github.com/docker/mcp-gateway/pkg/telemetry"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	legacycatalog "github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 // CreateOptions configures catalog creation behavior.

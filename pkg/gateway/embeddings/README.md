@@ -31,7 +31,7 @@ import (
     "context"
     "log"
 
-    "github.com/docker/mcp-gateway/pkg/gateway/embeddings"
+    "github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/embeddings"
 )
 
 func main() {

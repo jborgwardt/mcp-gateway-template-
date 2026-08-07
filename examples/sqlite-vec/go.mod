@@ -1,4 +1,4 @@
-module github.com/docker/mcp-gateway/examples/sqlite-vec
+module github.com/jborgwardt/mcp-gateway-template-/examples/sqlite-vec
 
 go 1.24
 

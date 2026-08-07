@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/docker/mcp-gateway/pkg/gateway/proxies"
-	"github.com/docker/mcp-gateway/pkg/mcp"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway/proxies"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/mcp"
 )
 
 func (cp *clientPool) runProxies(ctx context.Context, allowedHosts []string, longRunning bool) (proxies.TargetConfig, func(context.Context) error, error) {

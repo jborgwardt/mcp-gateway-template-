@@ -12,9 +12,9 @@ import (
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/commands"
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/version"
-	"github.com/docker/mcp-gateway/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/commands"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/version"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 func main() {

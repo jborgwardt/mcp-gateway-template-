@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/telemetry"
-	"github.com/docker/mcp-gateway/pkg/yq"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/yq"
 )
 
 type ParsedAddArgs struct {

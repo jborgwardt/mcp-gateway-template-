@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
 )
 
 // fakeClient provides policy decisions for tests.

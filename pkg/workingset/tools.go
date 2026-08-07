@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
 )
 
 func UpdateTools(ctx context.Context, dao db.DAO, id string, enable, disable, enableAll, disableAll []string) error {

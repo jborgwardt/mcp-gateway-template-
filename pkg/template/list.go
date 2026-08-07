@@ -7,7 +7,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 // List prints the available templates in the specified output format.

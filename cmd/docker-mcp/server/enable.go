@@ -8,11 +8,11 @@ import (
 	"github.com/docker/cli/cli/command"
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/hints"
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/hints"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
 )
 
 // Function pointers for testability (same pattern as pkg/workingset/oauth.go).

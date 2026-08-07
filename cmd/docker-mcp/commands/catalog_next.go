@@ -7,11 +7,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	catalognext "github.com/docker/mcp-gateway/pkg/catalog_next"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	catalognext "github.com/jborgwardt/mcp-gateway-template-/pkg/catalog_next"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 func catalogNextCommand() *cobra.Command {

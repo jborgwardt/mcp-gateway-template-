@@ -8,9 +8,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/client"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
 )
 
 func Remove(ctx context.Context, dao db.DAO, cwd string, id string) error {

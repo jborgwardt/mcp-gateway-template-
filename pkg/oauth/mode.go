@@ -4,7 +4,7 @@ import (
 	"context"
 	"os"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 // Mode determines which credential storage backend to use for a server.

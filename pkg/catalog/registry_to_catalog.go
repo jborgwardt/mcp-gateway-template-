@@ -10,7 +10,7 @@ import (
 	v0 "github.com/modelcontextprotocol/registry/pkg/api/v0"
 	"github.com/modelcontextprotocol/registry/pkg/model"
 
-	"github.com/docker/mcp-gateway/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
 )
 
 // ErrIncompatibleServer is returned by TransformToDocker when the server has
@@ -75,7 +75,7 @@ type (
 	RegistryEntry = v0.ServerResponse
 )
 
-// Using types from github.com/docker/mcp-gateway/pkg/catalog
+// Using types from github.com/jborgwardt/mcp-gateway-template-/pkg/catalog
 
 // Helper Functions
 

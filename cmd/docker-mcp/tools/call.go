@@ -20,7 +20,7 @@ func Call(ctx context.Context, version string, gatewayArgs []string, debug bool,
 	toolName := args[0]
 
 	// Initialize telemetry for CLI tool calls
-	meter := otel.GetMeterProvider().Meter("github.com/docker/mcp-gateway")
+	meter := otel.GetMeterProvider().Meter("github.com/jborgwardt/mcp-gateway-template-")
 	toolCallCounter, _ := meter.Int64Counter("mcp.cli.tool.calls",
 		metric.WithDescription("Tool calls from CLI"),
 		metric.WithUnit("1"))

@@ -8,8 +8,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
 )
 
 func List(ctx context.Context, dao db.DAO, format OutputFormat) error {

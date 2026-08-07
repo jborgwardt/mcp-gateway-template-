@@ -8,7 +8,7 @@ import (
 	"github.com/spf13/cobra"
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
 )
 
 func registryCommand() *cobra.Command {

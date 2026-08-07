@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
 )
 
 // IMPORTANT: config.yaml is the single source of truth for all config values.

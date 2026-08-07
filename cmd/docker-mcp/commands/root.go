@@ -10,12 +10,12 @@ import (
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/version"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/features"
-	"github.com/docker/mcp-gateway/pkg/migrate"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/version"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/migrate"
 )
 
 // Note: We use a custom help template to make it more brief.

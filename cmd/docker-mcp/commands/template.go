@@ -6,13 +6,13 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/pkg/client"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
-	"github.com/docker/mcp-gateway/pkg/telemetry"
-	"github.com/docker/mcp-gateway/pkg/template"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/template"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 func templateCommand() *cobra.Command {

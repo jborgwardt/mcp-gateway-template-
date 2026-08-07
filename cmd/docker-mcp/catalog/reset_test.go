@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
 )
 
 func TestReset(t *testing.T) {

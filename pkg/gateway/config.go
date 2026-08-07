@@ -1,6 +1,6 @@
 package gateway
 
-import "github.com/docker/mcp-gateway/pkg/catalog"
+import "github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 
 type Config struct {
 	Options

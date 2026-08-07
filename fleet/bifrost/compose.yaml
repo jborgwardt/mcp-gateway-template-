@@ -1,0 +1,41 @@
+# Bifrost MCP Gateway — Pi (hostname pi, 192.168.1.37)
+# Public: https://mcp.heil.haus  (Caddy Proxy Manager → host:8787)
+# MCP endpoint: https://mcp.heil.haus/mcp
+#
+# Deploy: ./fleet/deploy-bifrost.sh pi
+
+services:
+  bifrost:
+    image: maximhq/bifrost:latest
+    container_name: bifrost
+    restart: unless-stopped
+    ports:
+      - "8787:8080"
+    environment:
+      APP_HOST: "0.0.0.0"
+      APP_PORT: "8080"
+      LOG_LEVEL: info
+      LOG_STYLE: pretty
+    volumes:
+      - ${BIFROST_DATA:-./data}:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+      # docker CLI shim so Bifrost can spawn local stdio MCP containers
+      - ${BIFROST_LIBRARY:-./library}/bin/docker:/usr/local/bin/docker:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  bifrost-mcp-library:
+    build:
+      context: ${BIFROST_LIBRARY:-./library}
+      dockerfile: Dockerfile
+    image: bifrost-mcp-library:local
+    container_name: bifrost-mcp-library
+    restart: unless-stopped
+    ports:
+      - "8790:8000"
+    volumes:
+      - ${BIFROST_LIBRARY:-./library}/data:/data

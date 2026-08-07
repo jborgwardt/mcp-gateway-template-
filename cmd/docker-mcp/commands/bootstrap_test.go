@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
 )
 
 func TestBootstrapCatalogCommand(t *testing.T) {

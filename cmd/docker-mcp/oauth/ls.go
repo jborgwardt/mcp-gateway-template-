@@ -7,9 +7,9 @@ import (
 
 	seclient "github.com/docker/secrets-engine/client"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/secret-management/formatting"
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/secret-management/formatting"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
 )
 
 func Ls(ctx context.Context, outputJSON bool) error {

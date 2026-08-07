@@ -12,8 +12,8 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/commands"
-	"github.com/docker/mcp-gateway/pkg/features"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/commands"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 const defaultSourcePath = "/reference/"

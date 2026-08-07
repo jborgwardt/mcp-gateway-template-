@@ -58,7 +58,7 @@ The simplest way to tun the MCP Gateway with Docker Compose is with this kind of
 ```
 services:
   gateway:
-    image: docker/mcp-gateway
+    image: ghcr.io/jborgwardt/mcp-gateway-template
     command:
       - --servers=duckduckgo
     volumes:

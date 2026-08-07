@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
 )
 
 // mockAuthorizeRouting overrides the function pointers so Authorize() does not

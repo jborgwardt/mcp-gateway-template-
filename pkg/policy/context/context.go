@@ -1,8 +1,8 @@
 package policycontext
 
 import (
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
 )
 
 // Context carries policy request context values independent of server details.

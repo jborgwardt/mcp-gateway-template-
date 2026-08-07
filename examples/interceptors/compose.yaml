@@ -9,7 +9,7 @@ services:
   gateway:
     build:
       dockerfile_inline: |
-        FROM docker/mcp-gateway
+        FROM ghcr.io/jborgwardt/mcp-gateway-template
         RUN apk add jq
     command:
       - --transport=streaming

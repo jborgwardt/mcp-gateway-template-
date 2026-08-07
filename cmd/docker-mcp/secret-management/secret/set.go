@@ -8,7 +8,7 @@ import (
 
 	"github.com/docker/secrets-engine/client"
 
-	"github.com/docker/mcp-gateway/pkg/tui"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/tui"
 )
 
 const (

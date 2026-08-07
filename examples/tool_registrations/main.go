@@ -12,10 +12,10 @@ import (
 	"github.com/docker/cli/cli/flags"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/gateway"
-	"github.com/docker/mcp-gateway/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/gateway"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
 )
 
 // SerializableToolRegistration is a JSON-serializable version of gateway.ToolRegistration

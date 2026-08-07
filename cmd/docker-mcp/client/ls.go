@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/docker/mcp-gateway/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 const (

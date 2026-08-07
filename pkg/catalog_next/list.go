@@ -8,11 +8,11 @@ import (
 
 	"github.com/goccy/go-yaml"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	policycontext "github.com/docker/mcp-gateway/pkg/policy/context"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	policycontext "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/context"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 func List(ctx context.Context, dao db.DAO, format workingset.OutputFormat) error {

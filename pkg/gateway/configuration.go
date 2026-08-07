@@ -12,14 +12,14 @@ import (
 
 	"github.com/fsnotify/fsnotify"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/config"
-	"github.com/docker/mcp-gateway/pkg/docker"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	policycli "github.com/docker/mcp-gateway/pkg/policy/cli"
-	policycontext "github.com/docker/mcp-gateway/pkg/policy/context"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/docker"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	policycli "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/cli"
+	policycontext "github.com/jborgwardt/mcp-gateway-template-/pkg/policy/context"
 )
 
 type Configurator interface {

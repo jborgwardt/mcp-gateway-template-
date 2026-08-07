@@ -604,18 +604,13 @@ All Phase 1 & 2 implementation, testing, and validation work is **complete**. Th
 - **Storage Pattern**: `cmd/docker-mcp/internal/config/readwrite.go`
 
 ### Investigation Documentation
-- **Detailed Investigation**: `/Users/masegraye/dev/docker/id-writing/scratch/mcp-gateway-investigation.md`
 - **Feature Specification**: `docs/feature-specs/catalog-management/feature-spec.md`
 
 ## Contact Information
 
-**Primary Technical Contact**: Jim Clark (@slimslenderslacks)
-- Implemented multi-catalog gateway support (July 21, 2025)
-- Best person to consult for architecture questions
-
-**Secondary Contact**: David Gageot  
-- Implemented catalog management system (June-July 2025)
-- Expert on catalog CRUD operations and storage patterns
+Use the repository maintainers for fork-specific architecture and implementation
+questions. This checklist originated upstream and may contain historical context
+that should be revalidated before new work.
 
 ---
 

@@ -3,7 +3,7 @@ package catalog
 import (
 	"slices"
 
-	"github.com/docker/mcp-gateway/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
 )
 
 type Catalog struct {

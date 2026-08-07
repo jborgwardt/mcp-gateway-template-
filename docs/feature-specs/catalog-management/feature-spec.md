@@ -453,10 +453,10 @@ docker mcp catalog export prod-monitoring ./backups/prod-$(date +%Y%m%d).yaml
 **Volume Mount Requirement**:
 ```bash
 # For feature flags to work in container mode
-docker run -v ~/.docker:/root/.docker docker/mcp-gateway gateway run --use-configured-catalogs
+docker run -v ~/.docker:/root/.docker ghcr.io/jborgwardt/mcp-gateway-template gateway run --use-configured-catalogs
 
 # Or mount just the config
-docker run -v ~/.docker/config.json:/root/.docker/config.json docker/mcp-gateway gateway run --use-configured-catalogs
+docker run -v ~/.docker/config.json:/root/.docker/config.json ghcr.io/jborgwardt/mcp-gateway-template gateway run --use-configured-catalogs
 ```
 
 **Enhanced Error Handling**:

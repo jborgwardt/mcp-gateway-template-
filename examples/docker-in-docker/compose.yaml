@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: docker/mcp-gateway:dind
+    image: ghcr.io/jborgwardt/mcp-gateway-template:dind
     privileged: true
     ports:
       - "8080:8080"

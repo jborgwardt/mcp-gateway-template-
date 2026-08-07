@@ -8,8 +8,8 @@ import (
 
 	"github.com/docker/cli/cli/command"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/hints"
-	"github.com/docker/mcp-gateway/pkg/telemetry"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/hints"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/telemetry"
 )
 
 func Ls(ctx context.Context, dockerCli command.Cli, format Format) error {

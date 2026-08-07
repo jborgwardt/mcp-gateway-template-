@@ -18,14 +18,14 @@ import (
 	v0 "github.com/modelcontextprotocol/registry/pkg/api/v0"
 	"gopkg.in/yaml.v3"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	"github.com/docker/mcp-gateway/pkg/registryapi"
-	"github.com/docker/mcp-gateway/pkg/sliceutil"
-	"github.com/docker/mcp-gateway/pkg/validate"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/registryapi"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/sliceutil"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/validate"
 )
 
 const CurrentWorkingSetVersion = 1

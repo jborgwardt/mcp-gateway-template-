@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 )
 
 // roundTripFunc is an adapter to use functions as http.RoundTripper.

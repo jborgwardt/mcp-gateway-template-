@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
-	"github.com/docker/mcp-gateway/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
 )
 
 func Restore(_ context.Context, backupData []byte) error {

@@ -6,9 +6,9 @@ import (
 
 	"github.com/docker/cli/cli/command"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/hints"
-	"github.com/docker/mcp-gateway/pkg/client"
-	"github.com/docker/mcp-gateway/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/hints"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
 )
 
 func Connect(ctx context.Context, dockerCli command.Cli, cwd string, config client.Config, vendor string, global, quiet bool, workingSet string) error {

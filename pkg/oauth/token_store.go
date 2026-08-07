@@ -8,8 +8,8 @@ import (
 	"github.com/docker/docker-credential-helpers/credentials"
 	"golang.org/x/oauth2"
 
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
 )
 
 // TokenStore provides storage for OAuth tokens via credential helper

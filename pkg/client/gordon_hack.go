@@ -11,7 +11,7 @@ func GetGordonSetup(ctx context.Context) MCPClientCfg {
 		MCPClientCfgBase: MCPClientCfgBase{
 			DisplayName: "Ask Gordon",
 			Source:      "https://docs.docker.com/ai/gordon/",
-			Icon:        "https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/gordon.png",
+			Icon:        "https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/gordon.png",
 			ConfigName:  VendorGordon,
 			Err:         nil,
 		},

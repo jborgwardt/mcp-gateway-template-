@@ -2,7 +2,7 @@ system:
   claude-desktop:
     displayName: Claude Desktop
     source: https://claude.ai/download
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/claude.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/claude.svg
     installCheckPaths:
       - /Applications/Claude.app
       - $AppData\Claude\
@@ -20,7 +20,7 @@ system:
   claude-code:
     displayName: Claude Code
     source: https://claude.ai/download
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/claude.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/claude.svg
     installCheckPaths:
       - $HOME/.claude
       - $USERPROFILE\.claude
@@ -66,7 +66,7 @@ system:
   continue:
     displayName: Continue.dev
     source: https://www.continue.dev/
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/continue.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/continue.svg
     installCheckPaths:
       - $HOME/.continue
       - $USERPROFILE\.continue
@@ -84,7 +84,7 @@ system:
   cursor:
     displayName: Cursor
     source: https://www.cursor.com/
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/cursor.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/cursor.svg
     installCheckPaths:
       - /Applications/Cursor.app
       - $AppData/Cursor/
@@ -102,7 +102,7 @@ system:
   vscode:
     displayName: Visual Studio Code
     source: https://code.visualstudio.com/
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/vscode.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/vscode.svg
     installCheckPaths:
       - /Applications/Visual Studio Code.app
       - $APPDATA\Code\
@@ -139,7 +139,7 @@ system:
   goose:
     displayName: Goose
     source: https://github.com/block/goose
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/goose.png
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/goose.png
     installCheckPaths:
       - $HOME/.config/goose
       - $USERPROFILE\.config\goose
@@ -169,7 +169,7 @@ system:
   lmstudio:
     displayName: LM Studio
     source: https://lmstudio.ai/
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/lmstudio.png
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/lmstudio.png
     installCheckPaths:
       - $HOME/.lmstudio
       - $HOME/.cache/lm-studio
@@ -215,7 +215,7 @@ system:
   sema4:
     displayName: Sema4.ai Studio
     source: https://sema4.ai/links/docker-mcp-download
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/sema4.png
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/sema4.png
     installCheckPaths:
       - $HOME/.sema4ai
       - $USERPROFILE\AppData\Local\sema4ai
@@ -233,7 +233,7 @@ system:
   zed:
     displayName: Zed
     source: https://zed.dev/
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/zed.png
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/zed.png
     installCheckPaths:
       - $HOME/.config/zed
       - $USERPROFILE\.config\zed
@@ -288,7 +288,7 @@ project:
   cursor:
     displayname: Cursor
     projectfile: .cursor/mcp.json
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/cursor.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/cursor.svg
     yq:
       list: '.mcpServers | to_entries | map(.value + {"name": .key})'
       set: .mcpServers[$NAME] = $JSON
@@ -296,7 +296,7 @@ project:
   vscode:
     displayname: Visual Studio Code
     projectfile: .vscode/mcp.json
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/vscode.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/vscode.svg
     yq:
       list: '.servers | to_entries | map(.value + {"name": .key})'
       set: .servers[$NAME] = $JSON+{"type":"stdio"}
@@ -304,7 +304,7 @@ project:
   claude-code:
     displayname: Claude Code
     projectfile: .mcp.json
-    icon: https://raw.githubusercontent.com/docker/mcp-gateway/main/img/client/claude.svg
+    icon: https://raw.githubusercontent.com/jborgwardt/mcp-gateway-template-/main/img/client/claude.svg
     yq:
       list: '.mcpServers | to_entries | map(.value + {"name": .key})'
       set: .mcpServers[$NAME] = $JSON+{"type":"stdio"}

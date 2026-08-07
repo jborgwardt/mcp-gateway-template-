@@ -8,8 +8,8 @@ import (
 
 	"github.com/distribution/reference"
 
-	"github.com/docker/mcp-gateway/pkg/log"
-	"github.com/docker/mcp-gateway/pkg/signatures"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/log"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/signatures"
 )
 
 var verifyDockerImageSignatures = signatures.Verify

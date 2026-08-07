@@ -3,7 +3,7 @@ package commands
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/catalog"
 )
 
 func bootstrapCatalogCommand() *cobra.Command {

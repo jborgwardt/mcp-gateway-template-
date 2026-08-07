@@ -1,4 +1,4 @@
-module github.com/docker/mcp-gateway
+module github.com/jborgwardt/mcp-gateway-template-
 
 go 1.25.12
 

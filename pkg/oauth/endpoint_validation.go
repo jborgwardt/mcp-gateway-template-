@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/desktop"
-	"github.com/docker/mcp-gateway/pkg/oauth/dcr"
-	"github.com/docker/mcp-gateway/pkg/remoteurl"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oauth/dcr"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/remoteurl"
 )
 
 func guardedOAuthHTTPClient(ctx context.Context, timeout time.Duration) *http.Client {

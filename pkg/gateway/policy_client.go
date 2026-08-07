@@ -3,7 +3,7 @@ package gateway
 import (
 	"context"
 
-	"github.com/docker/mcp-gateway/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
 )
 
 func newPolicyClient(ctx context.Context) policy.Client {

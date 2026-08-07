@@ -1,6 +1,22 @@
-# Docker MCP Plugin and Docker MCP Gateway
+# MCP Gateway Template
 
-![build](https://github.com/docker/mcp-gateway/actions/workflows/ci.yml/badge.svg)
+![build](https://github.com/jborgwardt/mcp-gateway-template-/actions/workflows/ci.yml/badge.svg)
+
+This repository is a personal fork/template of Docker's MCP Gateway. It keeps
+the Docker CLI plugin behavior (`docker mcp`) while retargeting the source,
+build metadata, and container publishing defaults to `jborgwardt`.
+
+### Pi MCP gateway (hardwired)
+
+Lab clients in this repo talk to **Bifrost on the Pi** by default:
+
+| | |
+|--|--|
+| Endpoint | **https://mcp.heil.haus/mcp** |
+| Host | `pi` @ `192.168.1.37:8787` |
+| Cursor | `.cursor/mcp.json` |
+| Grok | `.grok/config.toml` |
+| Stack | `fleet/bifrost/` · deploy `./fleet/deploy-bifrost.sh pi` |
 
 The [MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/), in Docker Desktop, allows
 developers to configure and consume MCP servers from the [Docker MCP Catalog](https://hub.docker.com/mcp).
@@ -15,9 +31,9 @@ The [Model Context Protocol (MCP)](https://spec.modelcontextprotocol.io/) is an 
 
 ## Overview
 
-Developers face criticial barriers when integrating Model Context Protocol (MCP) tools into production workflows:
+Developers face critical barriers when integrating Model Context Protocol (MCP) tools into production workflows:
 
-- **Managing MCP server lifecycle** Each local MCP sever in the catalog runs in an isolated Docker container. npx and uvx servers are granted minimal host privileges.
+- **Managing MCP server lifecycle** Each local MCP server in the catalog runs in an isolated Docker container. npx and uvx servers are granted minimal host privileges.
 - **Providing a unified interface** AI models access MCP servers through a single Gateway.
 - **Handling authentication and security** Keep secrets out of environment variables using Docker Desktop's secrets management.
 - **Supports dynamic tool discovery** and configuration. Each MCP client (eg VS Code, Cursor, Claude Desktop, etc.) connects to the same Gateway configuration, ensuring consistency across different clients.
@@ -50,8 +66,8 @@ The MCP cli will already be installed on recent versions of Docker Desktop but y
 
 ```bash
 # Clone the repository
-git clone https://github.com/docker/mcp-gateway.git
-cd mcp-gateway
+git clone https://github.com/jborgwardt/mcp-gateway-template-.git
+cd mcp-gateway-template-
 mkdir -p "$HOME/.docker/cli-plugins/"
 
 # Build and install the plugin
@@ -122,6 +138,19 @@ docker mcp profile import input.yaml
 docker mcp profile push <profile-id> <oci-reference>
 docker mcp profile pull <oci-reference>
 ```
+
+For a searchable terminal-only catalog selector, use:
+
+```bash
+mcp-profile-select vohefett
+
+# Or from this repository, with a different profile:
+make profile-select PROFILE=dev-tools
+```
+
+The selector preloads the profile's current servers, supports bulk selection of
+filtered results, creates a local backup before applying changes, and verifies
+the final profile through the Docker MCP CLI. Docker Desktop is not required.
 
 #### Manage servers in a profile
 
@@ -339,5 +368,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - 💬 [Troubleshooting](/docs/troubleshooting.md)
 - 📖 [MCP Specification](https://modelcontextprotocol.io/specification/2025-11-25)
 - 🐳 [Docker Desktop Documentation](https://docs.docker.com/desktop/)
-- 🐛 [Report Issues](https://github.com/docker/mcp-gateway/issues)
-- 💬 [Discussions](https://github.com/docker/mcp-gateway/discussions)
+- 🐛 [Report Issues](https://github.com/jborgwardt/mcp-gateway-template-/issues)
+- 💬 [Discussions](https://github.com/jborgwardt/mcp-gateway-template-/discussions)

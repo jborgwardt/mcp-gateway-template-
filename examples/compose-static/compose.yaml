@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: docker/mcp-gateway
+    image: ghcr.io/jborgwardt/mcp-gateway-template
     ports:
       - "8811:8811"
     command:
@@ -27,7 +27,7 @@ services:
       - docker-mcp-transport=stdio
     volumes:
       - type: image
-        source: docker/mcp-gateway
+        source: ghcr.io/jborgwardt/mcp-gateway-template
         target: /docker-mcp
 
   mcp-fetch:
@@ -45,5 +45,5 @@ services:
       - docker-mcp-transport=stdio
     volumes:
       - type: image
-        source: docker/mcp-gateway
+        source: ghcr.io/jborgwardt/mcp-gateway-template
         target: /docker-mcp

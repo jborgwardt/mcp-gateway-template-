@@ -4,7 +4,7 @@ import (
 	"context"
 	"os"
 
-	"github.com/docker/mcp-gateway/pkg/config"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/config"
 )
 
 func Reset(ctx context.Context) error {

@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

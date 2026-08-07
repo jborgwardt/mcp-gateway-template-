@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/docker/mcp-gateway/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
 )
 
 var ErrCodexOnlySupportsGlobalConfiguration = errors.New("codex only supports global configuration. Re-run with --global or -g")

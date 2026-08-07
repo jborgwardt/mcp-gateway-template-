@@ -6,11 +6,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/docker/mcp-gateway/pkg/db"
-	"github.com/docker/mcp-gateway/pkg/oci"
-	"github.com/docker/mcp-gateway/pkg/policy"
-	"github.com/docker/mcp-gateway/pkg/validate"
-	"github.com/docker/mcp-gateway/pkg/workingset"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/db"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/oci"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/policy"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/validate"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/workingset"
 )
 
 type CatalogArtifact struct {

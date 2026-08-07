@@ -11,7 +11,7 @@ import (
 	"github.com/mikefarah/yq/v4/pkg/yqlib"
 	"github.com/tailscale/hujson"
 
-	"github.com/docker/mcp-gateway/pkg/yq"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/yq"
 )
 
 type YQ struct {

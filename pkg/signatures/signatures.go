@@ -17,8 +17,8 @@ import (
 	"github.com/sigstore/sigstore/pkg/signature"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/docker/mcp-gateway/cmd/docker-mcp/version"
-	"github.com/docker/mcp-gateway/pkg/desktop"
+	"github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/version"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/desktop"
 )
 
 // https://raw.githubusercontent.com/docker/keyring/refs/heads/main/public/mcp/latest.pub

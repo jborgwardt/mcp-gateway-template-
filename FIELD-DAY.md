@@ -47,6 +47,16 @@ docker exec cyberlab-kali nmap -sn 10.66.66.0/24
 #   use lab_http on juice shop port 3000
 ```
 
+## Pi Bifrost MCP gateway (hardwired)
+
+Live on **pi** `192.168.1.37` — Bifrost + library; public **https://mcp.heil.haus/mcp**.
+
+Repo hardwire (Cursor / Grok / fleet):
+
+- `.cursor/mcp.json` → `https://mcp.heil.haus/mcp`
+- `.grok/config.toml` → same
+- `fleet/bifrost/` + `./fleet/deploy-bifrost.sh pi`
+
 ## Still parked / not done
 - Commit+push of local fork changes (large module rebrand) — ready when you say push
 - Metasploitable2 restart loop (image quirk)

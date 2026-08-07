@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: docker/mcp-gateway
+    image: ghcr.io/jborgwardt/mcp-gateway-template
     volumes:
       - ./catalog.yaml:/mcp/catalog.yaml
     command:

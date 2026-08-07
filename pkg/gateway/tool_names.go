@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/docker/mcp-gateway/pkg/catalog"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/catalog"
 )
 
 var (

@@ -416,8 +416,8 @@ When adding telemetry to new operations:
 
 1. **Use Existing Providers**:
    ```go
-   tracer := otel.GetTracerProvider().Tracer("github.com/docker/mcp-gateway")
-   meter := otel.GetMeterProvider().Meter("github.com/docker/mcp-gateway")
+   tracer := otel.GetTracerProvider().Tracer("github.com/jborgwardt/mcp-gateway-template-")
+   meter := otel.GetMeterProvider().Meter("github.com/jborgwardt/mcp-gateway-template-")
    ```
 
 2. **Preserve Server Lineage**:
@@ -492,4 +492,4 @@ The system balances comprehensive coverage with performance efficiency, ensuring
 - [OpenTelemetry Documentation](https://opentelemetry.io/docs/) - Core OTEL concepts and SDKs
 - [Docker CLI Telemetry](https://github.com/docker/cli/tree/master/cli/command) - Docker's telemetry implementation
 - [MCP Protocol Specification](https://modelcontextprotocol.io/) - Model Context Protocol details
-- [MCP Gateway Repository](https://github.com/docker/mcp-gateway) - Source code and issues
+- [MCP Gateway Template Repository](https://github.com/jborgwardt/mcp-gateway-template-) - Source code and issues

@@ -72,7 +72,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     && go install mvdan.cc/gofumpt@latest
 COPY . .
 RUN rm -rf vendor
-RUN goimports -local github.com/docker/mcp-gateway -w .
+RUN goimports -local github.com/jborgwardt/mcp-gateway-template- -w .
 RUN gofumpt -w .
 
 FROM scratch AS format
@@ -139,7 +139,7 @@ RUN rm /usr/local/bin/docker-compose \
 FROM scratch AS mcp-gateway-dind
 COPY --from=dind / /
 RUN apk update && apk upgrade --no-cache && apk add --no-cache socat jq
-COPY --from=docker/mcp-gateway /docker-mcp /
+COPY --from=mcp-gateway /docker-mcp /
 RUN cat <<-'EOF' >/run.sh
 	#!/usr/bin/env sh
 	set -euxo pipefail

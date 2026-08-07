@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	pkgoauth "github.com/docker/mcp-gateway/pkg/oauth"
+	pkgoauth "github.com/jborgwardt/mcp-gateway-template-/pkg/oauth"
 )
 
 // mockRevokeRouting overrides the function pointers so Revoke() does not

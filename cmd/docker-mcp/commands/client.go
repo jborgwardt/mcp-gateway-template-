@@ -10,9 +10,9 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 
-	clientcli "github.com/docker/mcp-gateway/cmd/docker-mcp/client"
-	"github.com/docker/mcp-gateway/pkg/client"
-	"github.com/docker/mcp-gateway/pkg/features"
+	clientcli "github.com/jborgwardt/mcp-gateway-template-/cmd/docker-mcp/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/client"
+	"github.com/jborgwardt/mcp-gateway-template-/pkg/features"
 )
 
 func clientCommand(dockerCli command.Cli, cwd string, features features.Features) *cobra.Command {
