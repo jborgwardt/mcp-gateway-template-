@@ -58,11 +58,15 @@ Repo hardwire (Cursor / Grok / fleet):
 - `fleet/bifrost/` + `./fleet/deploy-bifrost.sh pi`
 
 ## Still parked / not done
-- Commit+push of local fork changes (large module rebrand) — ready when you say push
 - Metasploitable2 restart loop (image quirk)
 - VPS deploy (SSH was refused earlier)
 - Discord notify (opt-in, webhook needed)
 - Featherless / 480B Space
+
+## Cloud Agent status (2026-08-07)
+- Env bootstrap lives in `.cursor/{environment.json,install.sh,start.sh}` (Go + dockerd)
+- Bifrost remote MCP reachable at `https://mcp.heil.haus/mcp` (Context7 / fetch / memory / time)
+- Elicit test server Dockerfile pinned to Go **1.25.12** to match `go.mod`
 
 ## Secrets reminder (when you care again)
 - Pedro 2419: `grokhardwithme-cd74899942ad57df`
